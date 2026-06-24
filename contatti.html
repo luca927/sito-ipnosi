@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatti & Questionario — Studio di Ipnosi</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- EmailJS (decommentare quando si configura)
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  -->
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>Studio</span> di Ipnosi</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Apri menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="ipnosi.html">Ipnosi Regressiva <span class="chevron">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="ipnosi.html#cose">Cos'è l'ipnosi regressiva</a></li>
+            <li><a href="ipnosi.html#perche">Perché approcciarsi</a></li>
+            <li><a href="ipnosi.html#benefici">Benefici</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="sedute.html">Le Sedute <span class="chevron">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="sedute.html#come-funziona">Come funziona</a></li>
+            <li><a href="sedute.html#fasi">Fasi preliminari</a></li>
+            <li><a href="sedute.html#prezzi">Prezzi</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="percorsi.html">Percorsi <span class="chevron">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="percorsi.html#rinascita">Ciclo della Rinascita</a></li>
+            <li class="divider"></li>
+            <li><a href="percorsi.html#orizzonte">Orizzonte dell'Anima</a></li>
+            <li class="divider"></li>
+            <li><a href="percorsi.html#nove-lune">Nove Lune</a></li>
+          </ul>
+        </li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contatti.html" class="nav-cta">Prenota ora</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="hero-ornament"></div>
+    <p class="hero-eyebrow">Il primo passo</p>
+    <h1 class="page-hero-title">Questionario <em>preliminare</em></h1>
+    <p class="page-hero-sub">Raccontami di te. Le tue risposte mi permettono di prepararti un percorso su misura.</p>
+  </div>
+
+  <!-- FORM -->
+  <section class="section-navy">
+    <div class="container-narrow" style="padding:0 2rem;">
+      <p class="form-intro">Tutto ciò che condividerai resterà strettamente riservato tra noi, protetto dal più totale segreto professionale. Rispondo entro 48 ore.</p>
+
+      <form class="contact-form" id="contact-form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" required placeholder="Il tuo nome" />
+          </div>
+          <div class="form-group">
+            <label for="cognome">Cognome *</label>
+            <input type="text" id="cognome" name="cognome" required placeholder="Il tuo cognome" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="la-tua@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Telefono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+39 000 0000000" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="eta">Età</label>
+          <input type="number" id="eta" name="eta" min="18" max="99" placeholder="Es. 35" />
+        </div>
+
+        <div class="form-group">
+          <label for="motivazione">Cosa ti ha spinto a cercare l'ipnosi regressiva? *</label>
+          <textarea id="motivazione" name="motivazione" rows="4" required placeholder="Raccontami liberamente, non ci sono risposte giuste o sbagliate..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="blocchi">C'è qualcosa che senti come un blocco ricorrente nella tua vita?</label>
+          <textarea id="blocchi" name="blocchi" rows="3" placeholder="Schemi che si ripetono, sensazioni persistenti, relazioni difficili..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="esperienze">Hai già avuto esperienze con meditazione, ipnosi o pratiche simili?</label>
+          <textarea id="esperienze" name="esperienze" rows="3" placeholder="Descrivi brevemente cosa hai provato e come ti ha fatto sentire..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="aspettative">Cosa speri di ottenere da questa esperienza?</label>
+          <textarea id="aspettative" name="aspettative" rows="3" placeholder="Non esistono aspettative sbagliate..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="modalita">Preferenza modalità</label>
+          <select id="modalita" name="modalita">
+            <option value="" disabled selected>Seleziona...</option>
+            <option value="presenza">In presenza (Torino)</option>
+            <option value="online">Online</option>
+            <option value="indifferente">Indifferente</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="privacy" name="privacy" required />
+            <span>Ho letto e accetto la <a href="#" class="link-gold">Privacy Policy</a>. Comprendo che i miei dati saranno trattati con la massima riservatezza e non condivisi con terzi. *</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">Invia il questionario</button>
+        <p class="form-note">* Campi obbligatori. Risponderò entro 48 ore.</p>
+      </form>
+
+      <!-- Messaggio di successo (nascosto di default) -->
+      <div class="form-success" id="form-success">
+        <h3>Grazie, ho ricevuto il tuo questionario.</h3>
+        <p>Ti risponderò entro 48 ore per concordare il primo incontro.<br>Nel frattempo, se hai dubbi, consulta le <a href="faq.html" style="color:var(--gold-light);">FAQ</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span>Studio</span> di Ipnosi</a>
+          <p>Un viaggio verso te stesso,<br>accompagnato con cura.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigazione</h5>
+          <ul>
+            <li><a href="ipnosi.html">Ipnosi Regressiva</a></li>
+            <li><a href="sedute.html">Le Sedute</a></li>
+            <li><a href="percorsi.html">Percorsi</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Contatti</h5>
+          <p>Torino, Italia</p>
+          <p><a href="mailto:info@esempio.com">info@esempio.com</a></p>
+          <p><a href="tel:+390000000000">+39 000 000 0000</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Studio di Ipnosi Regressiva · <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
